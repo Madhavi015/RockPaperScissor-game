@@ -19,10 +19,8 @@ function playGame(UserChoice){
     userChoicePara.innerText="User choice: "+ UserChoice;
     computerChoicePara.innerText ="Computer choice: " + computerChoice;
 
-    gamesCount.innerText="Games Played : 0"+ gamesPlayed;
-    userScore.innerText="Your Wins: 0"+ userWins;
-    computerScore.innerText ="Computer Wins: 0"+ computerWins;
-
+    
+   
 
     if(UserChoice === computerChoice){
       resultPara.innerText= "Result :It's Draw!😊";
@@ -32,12 +30,18 @@ function playGame(UserChoice){
         (UserChoice==="scissor" && computerChoice==="paper")){
         resultPara.innerText ="Result : You won! 🤩";
         userWins++;
+        userScore.innerText="Your Wins: 0"+ userWins;
+        
        
     }else {
         resultPara.innerText= "Result : You lost! 😢";
         computerWins++;
+        computerScore.innerText ="Computer Wins: 0"+ computerWins;
+
     }
     gamesPlayed++;
+    gamesCount.innerText="Games Played : 0"+ gamesPlayed;
+   
 
 }
 function resetGame() {
